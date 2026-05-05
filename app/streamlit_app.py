@@ -22,9 +22,18 @@ st.write("Enter borrower details:")
 # ==============================
 loan_amnt = st.number_input("Loan Amount", min_value=1000.0, value=10000.0)
 annual_inc = st.number_input("Annual Income", min_value=1000.0, value=50000.0)
-dti = st.number_input("Debt-to-Income Ratio", min_value=0.0, value=15.0)
+dti = st.slider(
+    "Debt-to-Income Ratio (%)",
+    min_value=0.0,
+    max_value=50.0,
+    value=15.0,
+    step=0.1
+)
 revol_util = st.number_input("Revolving Utilization (%)", min_value=0.0, value=30.0)
-open_acc = st.number_input("Open Credit Accounts", min_value=0, value=5)
+open_acc=st.selectbox(
+    "open credit accounts",
+    [0,1,2,3,4,5]
+)
 
 # ==============================
 # FEATURE ENGINEERING
