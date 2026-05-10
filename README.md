@@ -129,4 +129,4 @@ python src/train.py
 
 ## Author
 
-Maha
+Napa Maharshi
